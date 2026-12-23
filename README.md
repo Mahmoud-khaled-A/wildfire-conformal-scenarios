@@ -1,6 +1,6 @@
 # What Can a Forecast Recover? Conformal Scenario Sets for Safe Wildfire Suppression Schedules
 
-Code and results for the paper by Mahmoud Khaled Abdelkader and Yassine Yaakoubi (Concordia University), submitted to LION 21.
+
 
 The paper studies a graph-based wildfire suppression model in which one deployment schedule must be timely in every protected spread scenario. It splits the perfect-information gap into a *sharing cost* and a *common-timing cost*, shows that learning scenario probabilities can recover at most the sharing cost, and plans only for the scenarios in a split-conformal prediction set, which bounds the probability of an unsafe placement.
 
