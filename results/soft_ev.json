@@ -1,0 +1,82 @@
+[
+ {
+  "seed": 1,
+  "RPsoft": 33.75,
+  "soft_unsafe": 0.5,
+  "EV": 35.25,
+  "EV_unsafe": 0.75,
+  "EV_inX": false
+ },
+ {
+  "seed": 2,
+  "RPsoft": 36.5,
+  "soft_unsafe": 0.75,
+  "EV": 38.25,
+  "EV_unsafe": 0.75,
+  "EV_inX": false
+ },
+ {
+  "seed": 3,
+  "RPsoft": 33.5,
+  "soft_unsafe": 0.75,
+  "EV": 35.0,
+  "EV_unsafe": 0.75,
+  "EV_inX": false
+ },
+ {
+  "seed": 4,
+  "RPsoft": 36.0,
+  "soft_unsafe": 0.5,
+  "EV": 37.25,
+  "EV_unsafe": 0.75,
+  "EV_inX": false
+ },
+ {
+  "seed": 5,
+  "RPsoft": 35.25,
+  "soft_unsafe": 0.75,
+  "EV": 36.25,
+  "EV_unsafe": 1.0,
+  "EV_inX": false
+ },
+ {
+  "seed": 6,
+  "RPsoft": 33.0,
+  "soft_unsafe": 0.75,
+  "EV": 34.5,
+  "EV_unsafe": 0.75,
+  "EV_inX": false
+ },
+ {
+  "seed": 7,
+  "RPsoft": 35.5,
+  "soft_unsafe": 0.75,
+  "EV": 37.0,
+  "EV_unsafe": 1.0,
+  "EV_inX": false
+ },
+ {
+  "seed": 8,
+  "RPsoft": 35.25,
+  "soft_unsafe": 0.75,
+  "EV": 36.0,
+  "EV_unsafe": 0.75,
+  "EV_inX": false
+ },
+ {
+  "seed": 9,
+  "RPsoft": 34.25,
+  "soft_unsafe": 0.75,
+  "EV": 36.25,
+  "EV_unsafe": 1.0,
+  "EV_inX": false
+ },
+ {
+  "seed": 10,
+  "RPsoft": 36.25,
+  "soft_unsafe": 0.75,
+  "EV": 36.5,
+  "EV_unsafe": 0.75,
+  "EV_inX": false
+ }
+]
